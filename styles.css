@@ -1,0 +1,155 @@
+/* ========================
+   RESET GENERAL
+======================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ========================
+   CONTENEDOR GENERAL
+======================== */
+main {
+    padding: 40px 20px;
+}
+
+/* ========================
+   HEADER
+======================== */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 160px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+header img:hover {
+    transform: scale(1.05);
+}
+
+/* ========================
+   SECCIONES
+======================== */
+section {
+    background: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-8px);
+}
+
+h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+    border-left: 5px solid #2563eb;
+    padding-left: 10px;
+}
+
+/* ========================
+   LISTAS
+======================== */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    background: #f1f5f9;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+li:hover {
+    background: #dbeafe;
+}
+
+/* ========================
+   ARTÍCULOS
+======================== */
+article {
+    margin-bottom: 20px;
+    padding: 15px;
+    border-left: 4px solid #2563eb;
+    background-color: #f8fafc;
+    border-radius: 8px;
+}
+
+/* ========================
+   FOOTER
+======================== */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0f172a;
+    color: white;
+    margin-top: 40px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+/* ========================
+   RESPONSIVE
+======================== */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+.btn-contacto {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.btn-contacto:hover {
+    background-color: #1d4ed8;
+}
+
+}
+
+
+
+
